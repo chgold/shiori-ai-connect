@@ -1,10 +1,13 @@
 {
   "name": "shiori-ai-connect",
-  "version": "1.0.0",
-  "description": "Shiori AI Connect — bookmark-manager tools: me, list/add/update/delete bookmarks, readable content, list/create tags, system info. Servio Protocol sidecar over the Shiori v1 + legacy API with in-process JWT token caching.",
+  "version": "2.0.0",
+  "description": "Shiori AI Connect — Goldnat Servio sidecar for Shiori (self-hosted bookmark manager): read-only tools over its REST API (bookmarks, tags, readable content, statistics). OAuth 2 + PKCE via servio-sidecar-kit.",
   "main": "src/index.js",
-  "scripts": { "start": "node src/index.js" },
-  "keywords": ["shiori", "bookmarks", "pocket", "read-later", "ai", "mcp", "servio"],
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node --test test/*.test.js"
+  },
+  "keywords": ["shiori", "bookmarks", "read-later", "ai", "mcp", "servio"],
   "author": "Gold Technology",
   "license": "MIT",
   "repository": { "type": "git", "url": "https://github.com/chgold/shiori-ai-connect.git" },
